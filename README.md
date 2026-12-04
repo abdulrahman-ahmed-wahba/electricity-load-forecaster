@@ -50,7 +50,8 @@ with the simplest possible forecast ("same hour as yesterday").
 ## Results during development
 
 Developed on 14 years of hourly load for one US utility region (AEP), taken from the
-public "Hourly Energy Consumption" dataset on Kaggle (data is not included in this
+public [Hourly Energy Consumption](https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption)
+dataset on Kaggle, originally from PJM Interconnection (data is not included in this
 repository). Numbers below are on a test year that was kept aside
 (August 2017 to August 2018):
 
@@ -106,6 +107,8 @@ python -m streamlit run app.py
 
 ## Data sources
 
+- Electricity consumption: [PJM Hourly Energy Consumption on Kaggle](https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption).
+  The data originally comes from PJM Interconnection.
 - Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Place search
   uses the Open-Meteo Geocoding API (GeoNames data). Open-Meteo's free API is for
   non-commercial use; read their terms before using this app commercially.
