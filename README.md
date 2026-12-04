@@ -4,6 +4,8 @@ A Streamlit app that takes a CSV of hourly electricity consumption, cleans it,
 trains a LightGBM forecasting model on it, checks how accurate the model is, and
 forecasts the next 24 hours.
 
+**Live demo:** https://electricity-load-forecaster-ml.streamlit.app/
+
 The accuracy check is the point of the app: it is always computed on your own file,
 on the most recent part of it that the model did not see, and it is always compared
 with the simplest possible forecast ("same hour as yesterday").
