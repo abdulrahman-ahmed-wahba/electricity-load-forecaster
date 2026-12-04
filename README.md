@@ -6,6 +6,9 @@ forecasts the next 24 hours.
 
 **Live demo:** https://electricity-load-forecaster-ml.streamlit.app/
 
+![Inputs: upload a file and pick a city](assets/app-screenshot-1.png)
+![Results: accuracy and 24-hour forecast](assets/app-screenshot-2.png)
+
 The accuracy check is the point of the app: it is always computed on your own file,
 on the most recent part of it that the model did not see, and it is always compared
 with the simplest possible forecast ("same hour as yesterday").
