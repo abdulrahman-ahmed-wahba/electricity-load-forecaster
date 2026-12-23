@@ -6,6 +6,7 @@ forecasts the next 24 hours.
 
 **Live demo:** https://electricity-load-forecaster-ml.streamlit.app/
 
+![Electricity Load Forecaster demo](assets/electricity_load_forecaster_demo.gif)
 ![Inputs: upload a file and pick a city](assets/app-screenshot-1.png)
 ![Results: accuracy and 24-hour forecast](assets/app-screenshot-2.png)
 
